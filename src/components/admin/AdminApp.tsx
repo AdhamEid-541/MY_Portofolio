@@ -72,7 +72,11 @@ export function AdminApp({
   }, [showToast]);
 
   useEffect(() => {
+    // Intentional: fetch projects from the server whenever auth state flips to
+    // true. This synchronizes local state with an external system (the API),
+    // which is exactly what effects are for — not the "derived state" anti-pattern.
     if (authenticated) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       void fetchProjects();
     }
   }, [authenticated, fetchProjects]);

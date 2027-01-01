@@ -12,6 +12,7 @@ export function Navbar() {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [lastPathname, setLastPathname] = useState(pathname);
 
   // Hide the main marketing nav inside /admin? Actually keeping a minimal bar
   // or showing nav everywhere makes navigation effortless. Let's keep nav everywhere
@@ -23,9 +24,13 @@ export function Navbar() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  useEffect(() => {
+  // Close the mobile menu on navigation. Adjusted during render (React's
+  // recommended pattern for deriving state from a changed prop) instead of
+  // inside an effect, which avoids an extra render pass after every route change.
+  if (pathname !== lastPathname) {
+    setLastPathname(pathname);
     setMenuOpen(false);
-  }, [pathname]);
+  }
 
   const isActive = (href: string) =>
     href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(`${href}/`);

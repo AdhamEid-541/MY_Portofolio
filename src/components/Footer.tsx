@@ -75,7 +75,7 @@ export function Footer() {
               {/* Replace "#" in src/data/site.ts with your real GitHub & LinkedIn URLs */}
               <a
                 href={SITE.social.github}
-                aria-label="GitHub (placeholder link — update in src/data/site.ts)"
+                aria-label="GitHub"
                 title="GitHub"
                 className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/[0.03] text-slate-300 transition-all hover:border-cyan-400/40 hover:bg-cyan-400/10 hover:text-cyan-300"
               >
@@ -85,7 +85,7 @@ export function Footer() {
               </a>
               <a
                 href={SITE.social.linkedin}
-                aria-label="LinkedIn (placeholder link — update in src/data/site.ts)"
+                aria-label="LinkedIn"
                 title="LinkedIn"
                 className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/[0.03] text-slate-300 transition-all hover:border-cyan-400/40 hover:bg-cyan-400/10 hover:text-cyan-300"
               >
