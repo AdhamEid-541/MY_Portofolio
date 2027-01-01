@@ -73,7 +73,7 @@ export default async function HomePage() {
             </h1>
 
             <p className="mt-5 max-w-xl text-base leading-relaxed text-slate-300 sm:text-lg">
-              I train production-grade <span className="text-white">AI/ML models</span> and engineer{" "}
+              I train production-grade <span className="text-white">AI/ML models</span> and build{" "}
               <span className="text-white">autonomous robotics systems</span> — turning research
               architectures into fast, reliable intelligence deployed on real hardware.
             </p>
