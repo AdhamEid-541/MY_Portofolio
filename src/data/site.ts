@@ -17,8 +17,8 @@ export const SITE = {
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://adham-eid.vercel.app",
   // Replace "#" with your real profile URLs before launching
   social: {
-    github: "#",
-    linkedin: "#",
+    github: "https://github.com/AdhamEid-541",
+    linkedin: "https://www.linkedin.com/in/adham-mamdouh-9608ba348/",
   },
 } as const;
 
@@ -147,7 +147,7 @@ export const ABOUT_CONTENT = {
     {
       period: "2024 – Present",
       title: "B.Sc. in Computer Science & Engineering",
-      subtitle: "Third-Year Student · [Add University Name]",
+      subtitle: "Third-Year Student · Alexandria National University",
       description:
         "Core focus on machine learning, computer vision, operating systems, data structures & algorithms, probability, and control engineering while shipping independent AI & robotics systems.",
     },
